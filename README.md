@@ -614,7 +614,7 @@ Performance evaluation includes inference time, memory usage, scheduling behavio
 
 The repository contains the machine-learning code, generated model parameters, embedded implementation, and supporting project files.
 
-A typical structure is:
+A typical structure is : 
 
 ```text
 EdgeAI_WaterGuard/
@@ -626,5 +626,6 @@ EdgeAI_WaterGuard/
 ├── train_autoencoder_tf.py
 ├── requirements.txt
 └── README.md
+
 
 
